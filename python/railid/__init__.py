@@ -21,7 +21,7 @@ from enum import Enum, IntEnum
 from pathlib import Path
 from typing import List, NoReturn, Optional, Union
 
-__version__ = "5.5.0"
+__version__ = "5.5.1"
 
 __all__ = [
     "ABI_VERSION",
